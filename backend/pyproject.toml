@@ -1,0 +1,26 @@
+[project]
+name = "amendment-desk"
+version = "0.1.0"
+requires-python = ">=3.13,<3.15"
+dependencies = [
+    "anthropic>=1.0",
+    "asyncpg",
+    "fastapi",
+    "httpx",
+    "pydantic-settings",
+    "tzdata",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff", "uvicorn"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ASYNC"]
+ignore = ["E501"]  # the formatter wraps code; long strings stay readable
