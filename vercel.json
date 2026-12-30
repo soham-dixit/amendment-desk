@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "web": { "root": "frontend", "framework": "vite" },
+    "api": { "root": "backend", "entrypoint": "main:app" }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": { "service": "api" } },
+    { "source": "/(.*)", "destination": { "service": "web" } }
+  ],
+  "regions": ["dub1"],
+  "schedules": {
+    "clean-up": { "schedule": "0 3 * * *", "path": "/api/cron/clean-up", "requestMethod": "GET" }
+  }
+}
