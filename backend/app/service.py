@@ -94,7 +94,7 @@ async def _read(
     cached: ExtractedEmail | None,
     log,
 ) -> Reading | None:
-    actor = f"Claude ({extractor.model})"
+    actor = "AI"
     try:
         extracted = cached or await extractor.extract(email, received_on)
     except ExtractionUnavailable:

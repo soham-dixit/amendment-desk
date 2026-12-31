@@ -37,7 +37,7 @@ export function Inbox() {
       <section className="hero">
         <h1>Plate changes, without the retyping.</h1>
         <p>
-          A broker writes an email. Claude reads it and shows where every value came from, the RDW register confirms the
+          A broker writes an email. AI reads it and shows where every value came from, the RDW register confirms the
           vehicle, and plain code applies the mandate. The model never decides.
         </p>
       </section>
