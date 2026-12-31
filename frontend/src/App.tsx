@@ -52,7 +52,7 @@ export function App() {
             <a href="https://www.linkedin.com/in/soham-dixit/" target="_blank" rel="noreferrer">
               LinkedIn
             </a>
-            <a href="https://github.com/soham-dixit" target="_blank" rel="noreferrer">
+            <a href="https://github.com/soham-dixit/amendment-desk" target="_blank" rel="noreferrer">
               GitHub
             </a>
             {contactEmail && <a href={`mailto:${contactEmail}`}>{contactEmail}</a>}
